@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Татьяна Барановская — маникюр, педикюр, ресницы</title>
+  <meta name="description" content="Татьяна Барановская: маникюр, педикюр и наращивание ресниц. Услуги, реальные цены, предварительный расчёт стоимости и заявка мастеру.">
+  <meta name="theme-color" content="#efe6dc">
+  <meta property="og:title" content="Татьяна Барановская — маникюр, педикюр, ресницы">
+  <meta property="og:description" content="Выберите услуги, посмотрите предварительную стоимость и оставьте заявку мастеру.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="assets/image_aba74ebae9646937.webp">
+  <link rel="icon" href="assets/image_b791fc6171668206.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  </noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Тексты, цены, фото и контакты меняются в js/config.js -->
+</head>
+<body>
+  <a class="skip" href="#services">К содержанию</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top">
+        <span class="logo__mark" aria-hidden="true">Т</span>
+        <span id="logo-name">Татьяна Барановская</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Разделы сайта">
+        <a href="#about">О мастере</a>
+        <a href="#services">Услуги</a>
+        <a href="#certificates">Сертификаты</a>
+        <a href="#calculator">Стоимость</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <a class="button button--small header__cta" href="#booking">Запись</a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="burger__lines" aria-hidden="true"></span>
+        <span class="burger__label">Меню</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid" id="hero-root"></div>
+    </section>
+
+    <section class="section section--sand" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__copy">
+          <p class="kicker">Давайте знакомиться</p>
+          <h2 id="about-title">Ваш мастер</h2>
+          <p>Татьяна Барановская — мастер маникюра, педикюра и наращивания ресниц.</p>
+          <p>Выберите подходящую процедуру и посмотрите предварительную стоимость до обращения. Детали и время визита Татьяна уточнит лично.</p>
+          <a class="button button--ghost" href="#services">Посмотреть услуги</a>
+        </div>
+        <figure class="about__image">
+          <img src="assets/image_aba74ebae9646937.webp" loading="lazy" decoding="async" alt="Именная карточка Татьяны Барановской">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Реальные документы о прохождении обучения: оригинальные изображения без изменения фамилии -->
+    <section class="section certificates" id="certificates" aria-labelledby="certificates-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker">Образование</p>
+          <h2 id="certificates-title">Сертификаты и обучение</h2>
+          <p class="lead">Профессиональные курсы по маникюру, педикюру и дизайну ногтей. Нажмите на документ, чтобы рассмотреть его целиком.</p>
+        </div>
+        <div class="certificates__grid">
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Профессиональный педикюр">
+        <span class="cert-card__image"><img src="assets/image_a982f5e12435074f.webp" alt="Сертификат: Профессиональный педикюр" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Профессиональный педикюр</span><span class="cert-card__issuer">PRO-PEDICURE · KRISTINA MININA</span><span class="cert-card__date">11.03.2025 <span aria-hidden="true">↗</span></span></span>
+      </button>
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Аппаратный маникюр">
+        <span class="cert-card__image"><img src="assets/image_9e593a856ec8146f.webp" alt="Сертификат: Аппаратный маникюр" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Аппаратный маникюр</span><span class="cert-card__issuer">Курс без режущих инструментов · MAVRIKA</span><span class="cert-card__date">16.11.2019 <span aria-hidden="true">↗</span></span></span>
+      </button>
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Моделирование гелем">
+        <span class="cert-card__image"><img src="assets/image_285c639e30cfdcde.webp" alt="Сертификат: Моделирование гелем" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Моделирование гелем</span><span class="cert-card__issuer">Modeling Gel Base Course · VIKTORIA</span><span class="cert-card__date">29.09.2020 <span aria-hidden="true">↗</span></span></span>
+      </button>
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Градиент в дизайне ногтей">
+        <span class="cert-card__image"><img src="assets/image_c6acfc6accc53443.webp" alt="Сертификат: Градиент в дизайне ногтей" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Градиент в дизайне ногтей</span><span class="cert-card__issuer">Полный курс · CRIS’Nail</span><span class="cert-card__date">28.05.2020 <span aria-hidden="true">↗</span></span></span>
+      </button>
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Художественная роспись">
+        <span class="cert-card__image"><img src="assets/image_27ddc6deaf6f36fb.webp" alt="Сертификат: Художественная роспись" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Художественная роспись</span><span class="cert-card__issuer">Basic STEP · творческая мастерская</span><span class="cert-card__date">2017 <span aria-hidden="true">↗</span></span></span>
+      </button>
+      <button class="cert-card" type="button" aria-label="Открыть сертификат: Маникюр и секреты покрытия">
+        <span class="cert-card__image"><img src="assets/image_386d5006d24f252d.webp" alt="Сертификат: Маникюр и секреты покрытия" loading="eager" decoding="async"></span>
+        <span class="cert-card__info"><span class="cert-card__name">Маникюр и секреты покрытия</span><span class="cert-card__issuer">Теоретический и практический курс</span><span class="cert-card__date">2017 <span aria-hidden="true">↗</span></span></span>
+      </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" id="services-kicker"></p>
+          <h2 id="services-title"></h2>
+          <p class="lead" id="services-lead"></p>
+        </div>
+        <div class="cards" id="services-root"></div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="calculator" aria-labelledby="calculator-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" id="calculator-kicker"></p>
+          <h2 id="calculator-title"></h2>
+          <p class="lead" id="calculator-lead"></p>
+        </div>
+        <div class="calc">
+          <div class="calc__list" id="calculator-list"></div>
+          <aside class="summary">
+            <p class="kicker">Ваш расчёт</p>
+            <p class="summary__total" id="total-value" aria-live="polite">0 ₽</p>
+            <p class="summary__meta" id="total-meta">Ничего не выбрано</p>
+            <ul class="summary__list" id="selected-list"></ul>
+            <p class="summary__meta" id="price-note"></p>
+            <div class="summary__actions">
+              <a class="button" href="#booking" id="to-booking">Перейти к заявке</a>
+              <button class="button button--ghost" type="button" id="clear-selection">Сбросить</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" id="portfolio-kicker"></p>
+          <h2 id="portfolio-title"></h2>
+          <p class="lead" id="portfolio-lead"></p>
+        </div>
+        <div class="filters" id="portfolio-filters" role="toolbar" aria-label="Фильтр работ"></div>
+        <div class="shots" id="portfolio-root"></div>
+        <p class="empty" id="portfolio-empty" hidden>В этой категории пока нет кадров.</p>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" id="advantages-kicker"></p>
+          <h2 id="advantages-title"></h2>
+          <p class="lead" id="advantages-lead"></p>
+        </div>
+        <div class="advantages" id="advantages-root"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" hidden aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" id="reviews-kicker"></p>
+          <h2 id="reviews-title"></h2>
+          <p class="lead" id="reviews-lead"></p>
+        </div>
+        <div class="reviews" id="reviews-root"></div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="section__head">
+          <p class="kicker" id="faq-kicker"></p>
+          <h2 id="faq-title"></h2>
+          <p class="lead" id="faq-lead"></p>
+        </div>
+        <div class="faq" id="faq-root"></div>
+      </div>
+    </section>
+
+    <section class="section" id="booking" aria-labelledby="booking-title">
+      <div class="container booking">
+        <div class="booking__info">
+          <p class="kicker" id="booking-kicker"></p>
+          <h2 id="booking-title"></h2>
+          <p class="lead" id="booking-lead"></p>
+          <div id="contact-facts"></div>
+          <figure class="booking__photo" id="booking-photo"></figure>
+        </div>
+
+        <form class="form" id="booking-form" novalidate>
+          <p class="form__title">Оставить заявку</p>
+          <p class="booking-helper">Укажите контакты и удобное время. Перед отправкой можно посмотреть готовое сообщение. Черновик хранится только в этом браузере и никуда не отправляется.</p>
+
+          <div class="field">
+            <label for="client-name">Имя</label>
+            <input id="client-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться" aria-required="true" aria-describedby="name-error">
+            <p class="field__error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="client-phone">Телефон</label>
+            <input id="client-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+7 900 000-00-00" aria-required="true" aria-describedby="phone-error">
+            <p class="field__error" id="phone-error"></p>
+          </div>
+          <div class="field">
+            <label for="client-time">Удобное время</label>
+            <input id="client-time" name="time" type="text" maxlength="120" placeholder="Например, пятница после 15:00">
+          </div>
+          <div class="field">
+            <label for="client-comment">Комментарий</label>
+            <textarea id="client-comment" name="comment" maxlength="500" placeholder="Цвет, длина, аллергия на материалы"></textarea>
+          </div>
+
+          <details class="booking-preview-details">
+            <summary>Посмотреть текст заявки</summary>
+            <pre class="preview" id="request-preview"></pre>
+          </details>
+          <p class="booking-mode" id="booking-mode"></p>
+          <p class="booking-helper">Это заявка, а не автоматическое бронирование времени. Татьяна подтвердит запись в переписке.</p>
+          <div class="form__actions">
+            <button class="button" type="submit" id="book-button">Записаться</button>
+            <button class="button button--ghost" type="button" id="copy-button">Скопировать текст</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p id="footer-brand">Татьяна Барановская</p>
+      <p id="footer-note"></p>
+      <a href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <div class="mobile-booking-bar" id="mobile-booking-bar" aria-label="Быстрая запись">
+    <div class="mobile-booking-bar__text"><strong>Запись к Татьяне</strong><span>Маникюр · Педикюр · Ресницы</span></div>
+    <a class="button" href="#booking">Записаться</a>
+  </div>
+
+  <div class="selection-bar" id="selection-bar">
+    <p id="selection-bar-text"></p>
+    <a class="button button--small button--light" href="#booking">К заявке</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="certificate-dialog" id="certificate-dialog" aria-label="Просмотр сертификата">
+    <div class="certificate-dialog__top">
+      <strong id="certificate-dialog-title">Сертификат</strong>
+      <button class="certificate-dialog__close" type="button" id="certificate-dialog-close">Закрыть ✕</button>
+    </div>
+    <img class="certificate-dialog__image" id="certificate-dialog-img" alt="">
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр работы">
+    <div class="lightbox__frame">
+      <button class="lightbox__close" type="button" id="lightbox-close">Закрыть</button>
+      <img id="lightbox-image" alt="">
+      <div class="lightbox__bar">
+        <button class="button button--ghost button--small" type="button" id="lightbox-prev">Назад</button>
+        <p id="lightbox-caption"></p>
+        <button class="button button--ghost button--small" type="button" id="lightbox-next">Дальше</button>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="config-error">Для этого сайта нужен JavaScript. Включите его и обновите страницу.</p>
+  </noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+<script src="js/certificates.js"></script>
+</body>
+</html>

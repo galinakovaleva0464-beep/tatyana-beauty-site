@@ -1,0 +1,8 @@
+{
+  "name": "tatyana-baranovskaya",
+  "private": true,
+  "description": "Сайт мастера Татьяны Барановской: маникюр, педикюр и ресницы",
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File ./serve.ps1"
+  }
+}
