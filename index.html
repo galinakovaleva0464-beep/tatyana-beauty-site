@@ -6,6 +6,18 @@
   <title>Татьяна Барановская — маникюр, педикюр, ресницы</title>
   <meta name="description" content="Татьяна Барановская: маникюр, педикюр и наращивание ресниц. Услуги, реальные цены, предварительный расчёт стоимости и заявка мастеру.">
   <meta name="theme-color" content="#efe6dc">
+  <script>
+    (function () {
+      var saved = "";
+      try { saved = localStorage.getItem("tb-theme") || ""; } catch (error) {}
+      var theme = saved === "dark" || saved === "light"
+        ? saved
+        : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#161311" : "#efe6dc");
+    })();
+  </script>
   <meta property="og:title" content="Татьяна Барановская — маникюр, педикюр, ресницы">
   <meta property="og:description" content="Выберите услуги, посмотрите предварительную стоимость и оставьте заявку мастеру.">
   <meta property="og:type" content="website">
@@ -39,6 +51,10 @@
         <a href="#faq">Вопросы</a>
         <a href="#booking">Запись</a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Включить тёмную тему">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="theme-toggle__label">Тёмная</span>
+      </button>
       <a class="button button--small header__cta" href="#booking">Запись</a>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav">
         <span class="burger__lines" aria-hidden="true"></span>
@@ -277,6 +293,31 @@
     <p class="config-error">Для этого сайта нужен JavaScript. Включите его и обновите страницу.</p>
   </noscript>
 
+  <script>
+    (function () {
+      var button = document.getElementById("theme-toggle");
+      var root = document.documentElement;
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (!button) return;
+
+      function paint(theme) {
+        var dark = theme === "dark";
+        root.setAttribute("data-theme", dark ? "dark" : "light");
+        button.setAttribute("aria-pressed", dark ? "true" : "false");
+        button.setAttribute("aria-label", dark ? "Включить светлую тему" : "Включить тёмную тему");
+        var label = button.querySelector(".theme-toggle__label");
+        if (label) label.textContent = dark ? "Светлая" : "Тёмная";
+        if (meta) meta.setAttribute("content", dark ? "#161311" : "#efe6dc");
+      }
+
+      paint(root.getAttribute("data-theme") === "dark" ? "dark" : "light");
+      button.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        paint(next);
+        try { localStorage.setItem("tb-theme", next); } catch (error) {}
+      });
+    })();
+  </script>
   <script src="js/config.js"></script>
   <script src="js/app.js"></script>
 <script src="js/certificates.js"></script>
