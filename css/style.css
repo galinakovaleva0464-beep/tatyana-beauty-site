@@ -797,9 +797,9 @@ h3 {
   background: transparent;
   text-align: left;
   font-family: var(--display);
-  font-size: clamp(26px, 3vw, 36px);
+  font-size: clamp(24px, 2.4vw, 32px);
   font-style: italic;
-  line-height: 1.05;
+  line-height: 1.14;
   cursor: pointer;
 }
 
