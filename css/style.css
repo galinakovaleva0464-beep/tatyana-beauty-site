@@ -1557,3 +1557,109 @@ html { scroll-padding-top: calc(var(--header) + 16px); }
 .booking-preview-details { margin: 8px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .booking-preview-details summary { cursor: pointer; padding: 15px 0; font-weight: 500; color: var(--ink); }
 .booking-preview-details .preview { min-height: 0; border: 0; padding-top: 4px; }
+
+
+/* Theme switch: full light/dark palette */
+html[data-theme="light"] {
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #171411;
+  --sheet: #231d19;
+  --sand: #332923;
+  --rose: #e6aaa3;
+  --ink: #f7eee5;
+  --muted: #d3c3b9;
+  --line: rgba(247, 238, 229, 0.24);
+}
+
+/* Consistent theme control on desktop and mobile */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 8px 11px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: 500 12px/1.15 var(--body);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme-toggle:hover {
+  border-color: var(--rose);
+}
+.theme-toggle__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  line-height: 1;
+}
+.theme-toggle__icon::before { content: "\263E"; }
+html[data-theme="dark"] .theme-toggle__icon::before { content: "\2600"; }
+
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(ellipse 75% 35% at 100% 0%, rgba(181, 108, 99, 0.14), transparent 60%),
+    linear-gradient(180deg, #201916 0%, var(--paper) 45%, #1a1512 100%);
+}
+html[data-theme="dark"] .header {
+  background: rgba(30, 24, 21, 0.96);
+}
+html[data-theme="dark"] .section--sand {
+  background: rgba(79, 59, 52, 0.27);
+}
+html[data-theme="dark"] .card {
+  background: rgba(52, 42, 37, 0.76);
+}
+html[data-theme="dark"] .welcome-path {
+  background: rgba(54, 43, 38, 0.90);
+}
+html[data-theme="dark"] .card__media {
+  background: #29231f;
+}
+html[data-theme="dark"] .card__photo-note {
+  color: var(--muted);
+}
+html[data-theme="dark"] .cert-card {
+  background: #2b231f;
+}
+html[data-theme="dark"] .cert-card__image {
+  background: #3a302b;
+}
+html[data-theme="dark"] .mobile-booking-bar {
+  background: rgba(35, 29, 25, 0.98);
+}
+html[data-theme="dark"] .button:not(.button--ghost):not(.button--light) {
+  color: #171411;
+}
+html[data-theme="dark"] .button--ghost:hover {
+  color: #171411;
+}
+html[data-theme="dark"] .selection-bar {
+  color: #171411;
+}
+html[data-theme="dark"] .selection-bar .button--light {
+  background: #332923;
+  color: #f7eee5;
+}
+@media (max-width: 760px) {
+  .theme-toggle {
+    min-width: 42px;
+    min-height: 42px;
+    padding: 7px;
+  }
+  .theme-toggle__label { display: none; }
+}
+@media print {
+  html[data-theme="dark"] body {
+    background: #fff;
+    color: #111;
+  }
+}
