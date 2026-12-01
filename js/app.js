@@ -362,14 +362,6 @@
       body.append(top, el("h3", null, service.name || "Услуга"), el("p", null, service.description || ""));
       var foot = el("div", "card__foot");
       foot.append(el("span", "card__price", formatServicePrice(service)));
-      var button = el("button", "button button--small", "В расчёт");
-      button.type = "button";
-      button.dataset.serviceId = service.id;
-      button.disabled = !priceOk(service);
-      button.addEventListener("click", function () {
-        setSelected(service.id, !state.selected.has(service.id));
-      });
-      foot.append(button);
       body.append(foot);
       card.append(media);
       if (service.illustration) {
@@ -759,10 +751,6 @@
     document.querySelectorAll("[data-service-id]").forEach(function (node) {
       var on = state.selected.has(node.dataset.serviceId);
       if (node.tagName === "INPUT") node.checked = on;
-      if (node.tagName === "BUTTON") {
-        node.textContent = on ? "В расчёте" : "В расчёт";
-        node.setAttribute("aria-pressed", on ? "true" : "false");
-      }
     });
     updateQuote();
   }
