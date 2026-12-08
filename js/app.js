@@ -250,11 +250,6 @@
     }
 
     root.append(copy);
-    if (hero.image) {
-      var figure = el("figure", "hero__figure");
-      figure.append(createImage(hero.image, hero.imageAlt || studioName(), "", true));
-      root.append(figure);
-    }
     root.append(renderWelcomePaths(hero.paths));
   }
 
